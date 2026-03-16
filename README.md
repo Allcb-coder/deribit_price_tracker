@@ -30,5 +30,5 @@ A backend service that tracks cryptocurrency prices from Deribit exchange and pr
 
 ### 1. Clone the repository
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Allcb-coder/deribit_price_tracker
 cd deribit_price_tracker
